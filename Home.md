@@ -1,1 +1,1 @@
-Welcome to the core.common.localizablestring wiki!
+Welcome to the Core.Common.LocalizableString wiki!
