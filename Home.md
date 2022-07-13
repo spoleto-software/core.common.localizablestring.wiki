@@ -8,5 +8,5 @@ var multiString = new LocalizableString(rawString);
 var multiString = (LocalizableString) rawString;
 
 var ruString = multiString.GetCurrentString("ru"); // gets Russian translation
-var ruString = multiString.GetCurrentString("en"); // gets English translation
+var enString = multiString.GetCurrentString("en"); // gets English translation
 ```
